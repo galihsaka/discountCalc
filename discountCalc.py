@@ -1,0 +1,5 @@
+print("Welcome to discount calculator program")
+price=int(input("Input price: "))
+discount=int(input("Input discount(%): "))
+finalPrice=str(int(price-(price*(discount/100))))
+print("The Final price: "+finalPrice)
